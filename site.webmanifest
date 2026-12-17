@@ -1,10 +1,10 @@
 {
-  "name": "Noticing Maths \u2014 Etain Kiely",
-  "short_name": "Noticing Maths",
+  "name": "Etain Kiely | Mathematics, Intelligence & Life",
+  "short_name": "Etain Kiely",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#e6dbc2",
-  "theme_color": "#526652",
+  "background_color": "#f5f3e9",
+  "theme_color": "#173b32",
   "icons": [
     {
       "src": "/favicon.svg",
