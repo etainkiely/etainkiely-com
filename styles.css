@@ -297,3 +297,47 @@ html{background:#e5e9dd}body{background:#e5e9dd}.book{background:var(--paper);ba
 @media(max-width:1100px){.navin{padding:0 24px}.navlinks{gap:9px;font-size:.76rem}.identity-hero{margin-left:-70px;margin-right:-26px;padding-left:70px;padding-right:26px}}
 @media(max-width:900px){.menu{display:block}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}.navlinks.open{display:flex}.identity-hero{grid-template-columns:1fr}.identity-visual{max-width:340px}.brand small{display:block}}
 @media(max-width:720px){main{padding:0 18px}.identity-hero{margin:0 -18px;padding:42px 18px}.dark,.universal{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}.feature-grid,.evidence-grid,.studio-form{grid-template-columns:1fr}.studio-form{padding:15px}.brand small{font-size:.54rem}.navin{padding:0 14px}.section{padding:38px 0}footer{padding:24px 18px}.identity-visual{max-width:280px}.identity-hero h1{font-size:clamp(2.65rem,11vw,4rem)}}
+
+
+/* Naturalist's field studio — 2026-12-17.
+   A botanical editorial identity, with contemporary research readability. */
+:root{--paper:#f3ebdb;--paper-light:#fcf8ee;--paper-deep:#e5ddc8;--ink:#24382e;--soft:#495747;--pencil:#6c6555;--moss:#4b6348;--moss-deep:#20392e;--atlantic:#365b59;--ochre:#b18a49;--rust:#945d46;--line:rgba(52,64,43,.22)}
+html,body{background:#e5ddc8}
+.book{background:var(--paper)}
+nav{background:rgba(243,235,219,.98);border-bottom-color:#b8ad91}
+.navlinks a:hover,.navlinks a.active,.navlinks a[aria-current="page"]{border-color:var(--ochre);color:var(--moss-deep)}
+.brand strong{font-size:1.75rem}.brand small{letter-spacing:.13em}
+.identity-hero{position:relative;isolation:isolate;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,70px);background:radial-gradient(ellipse at 87% 12%,#42523a 0,transparent 58%),linear-gradient(135deg,#20392e,#172c25);padding-top:clamp(45px,6vw,88px);padding-bottom:clamp(45px,6vw,84px)}
+.identity-hero h1{font-size:clamp(3rem,5.3vw,5.5rem);max-width:780px}
+.identity-hero h1 em{color:#e4d5ac}
+.identity-hero .kicker{color:#e0c58a}
+.identity-hero .identity-lede{font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.65rem);color:#f3ebdb;line-height:1.45}
+.identity-hero .identity-credentials{font-size:.84rem;line-height:1.65;max-width:580px;color:#d4dfcb}
+.identity-hero .btn{border-radius:3px;border-color:#cfbd91;padding:12px 15px}
+.identity-hero .btn.primary{background:#e4d5ac;color:#20392e}
+.identity-hero .btn.primary:hover,.identity-hero .btn.primary:focus-visible{background:#fcf8ee;color:#20392e}
+.identity-hero .identity-signature{color:#e4d5ac;font-size:1.7rem;margin:24px 0 0}
+.identity-visual.field-portrait{margin:0;max-width:none;padding:11px 11px 0;border:1px solid rgba(228,213,172,.55);border-radius:48% 48% 3px 3px;background:rgba(228,213,172,.05)}
+.identity-visual.field-portrait img{aspect-ratio:4/5;object-fit:cover;object-position:58% center;border-radius:48% 48% 2px 2px}
+.identity-visual.field-portrait figcaption{font-size:.76rem;line-height:1.5;color:#e4d5ac;padding:12px 4px;letter-spacing:.08em;text-transform:uppercase}
+.field-compass{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);margin:0;padding:0;list-style:none}
+.field-compass li{padding:24px 20px;border-right:1px solid var(--line)}.field-compass li:last-child{border-right:0}
+.field-compass strong{font-family:var(--serif);font-size:1.55rem;font-weight:400;display:block;margin-bottom:3px}
+.field-compass span{font-size:.86rem;color:var(--soft)}
+.field-intro{padding:42px 0 24px}.field-intro .section-head{margin-bottom:20px}
+.field-intro .bigq{color:var(--moss-deep)}
+.card,.note,.trait,.metric,.thread,.evidence-card{background:var(--paper-light);border-radius:3px;border-color:var(--line)}
+.card h3,.section-head h2,.page-title{color:var(--moss-deep)}
+.card .kicker,.kicker{color:var(--moss)}
+.feature-grid .card img,.feature-grid .card svg{border-radius:2px}
+.btn{border-radius:3px}.dark{background:#20392e}.dark .section-head h2,.darkcard h3{color:#f3ebdb}
+.universal{background:#365b59}
+.page-hero{border-bottom:1px solid var(--line);padding-bottom:38px}
+.page-title em{color:var(--moss);font-weight:400}
+.field-note{background:#ebe1cc;border-left:3px solid var(--ochre);padding:17px 20px;margin-top:22px}
+.field-note p{margin:0;color:var(--soft)}
+.field-note strong{color:var(--moss-deep)}
+/* Keep the expanded navigation comfortable and avoid clipping on medium screens. */
+@media(max-width:1180px){.menu{display:block}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}.navlinks.open{display:flex}}
+@media(max-width:900px){.identity-hero{grid-template-columns:1fr}.identity-visual.field-portrait{width:min(100%,400px);justify-self:center}}
+@media(max-width:720px){.field-compass{grid-template-columns:1fr}.field-compass li{border-right:0;border-bottom:1px solid var(--line);padding:15px 4px}.field-compass li:last-child{border-bottom:0}.identity-hero h1{font-size:clamp(2.7rem,11vw,4rem)}.identity-visual.field-portrait{width:min(100%,310px)}.field-intro{padding:34px 0 20px}}
